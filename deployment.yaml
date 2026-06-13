@@ -18,3 +18,7 @@ spec:
           imagePullPolicy: Always  # ⬅️ wajib ada ini!
           ports:
             - containerPort: 80
+          env:
+            - name: message
+              value: "test"
+           

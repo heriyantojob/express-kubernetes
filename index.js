@@ -8,7 +8,7 @@ const app = express();
 
 app.get('/', function(req, res) {
 
-    res.send('test lagi');
+    res.send("message: " + process.env.message);
 
 });
 
