@@ -3,10 +3,9 @@ https://www.digitalocean.com/community/tutorials/deploying-an-express-applicatio
  deploy dan build ke cloud  with .sh
  =====================
  ./build.sh
-
  chmod +x deploy.sh
-
  ./deploy.sh
+ 
  ========
  docker
  ==========
